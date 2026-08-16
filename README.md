@@ -1,4 +1,4 @@
-## <img src="https://64.media.tumblr.com/72d115065e95039f2fa5a2c835821300/3180fdf5b0a2d7e6-b7/s100x200/e4b3239f2355f79bb5988442cb3c3af669d89e76.gifv" width="400" />
+## <img src="https://64.media.tumblr.com/48197f2f67cfb681a116d0ab56d7c819/789386645e410a1e-c9/s250x400/f57eabbf689abd07d4cef97127cebebcf2284787.gif" width="400" />
 
 <!-- Ganti link src di bawah dengan link gambar atau GIF pilihanmu -->
 <img align="right" width="300" src="https://i.pinimg.com/originals/b1/5e/cf/b15ecfd7099d2f2f56396ab22cf71a51.gif" alt="kucingngoding GIF" />
@@ -12,7 +12,7 @@ Hi, I'm a student and passionate developer from **Indonesia** 🇮🇩
 
 <br><br>
 
-## <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDB1ZHV3OTBlemo2cGF4M3RuYTI0N3JwbGdyM284eDJhb294cDJydCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UuzwffmvtBNGjYyEUe/giphy.gif" width="40" /> A little more about me...
+## <img src="https://64.media.tumblr.com/857a1bafa87f6227d40a5d2f574b9f7f/d3ecf425d6adeae9-88/s250x400/9351ab94b2032033daf6d8054431ef27dcc41abb.gif" width="40" /> A little more about me...
 
 ```javascript
 const gabby = {
