@@ -1,7 +1,7 @@
 ## <img src="https://64.media.tumblr.com/48197f2f67cfb681a116d0ab56d7c819/789386645e410a1e-c9/s250x400/f57eabbf689abd07d4cef97127cebebcf2284787.gif" width="400" />
 
 <!-- Ganti link src di bawah dengan link gambar atau GIF pilihanmu -->
-<img align="right" width="300" src="https://i.pinimg.com/originals/57/6f/53/576f5368cd605bbcc684427b206dd897.gif" alt="kucingngoding GIF" />
+<img align="right" width="250" src="https://i.pinimg.com/originals/57/6f/53/576f5368cd605bbcc684427b206dd897.gif" alt="kucingngoding GIF" />
 
 Hi, I'm a student and passionate developer from **Indonesia** 🇮🇩
 - 💻 Coding is my hobby! #mewhenilie
