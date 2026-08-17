@@ -3,6 +3,7 @@
 <!-- Ganti link src di bawah dengan link gambar atau GIF pilihanmu -->
 <img align="right" width="250" src="https://i.pinimg.com/736x/4d/0c/ba/4d0cba69dccfaa8f83437ca9696b038f.jpg" alt="kucingngoding jpg" />
 
+
 Hi, I'm a student and passionate developer from **Indonesia** 🇮🇩
 - 💻 Coding is my hobby! #mewhenilie
 - 🚀 Currently exploring AI technologies, web development, and game engines (Unity, Unreal Engine, Roblox Studio).
