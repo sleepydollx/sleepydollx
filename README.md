@@ -10,6 +10,7 @@ Hi, I'm a student and passionate developer from **Indonesia** 🇮🇩
 - 📚 Huge fan of literature, gaming, and all things tech.
 - 🐑 I play piano or cozy games when i'm burnout
 - ⚡ The more you learn in code the more you realize you know nothing 😸
+- 💤 i'm sleepy
 
 <br><br>
 
